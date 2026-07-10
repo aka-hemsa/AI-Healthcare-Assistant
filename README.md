@@ -109,11 +109,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 For any inquiries or suggestions, please reach out:
 
-- **LinkedIn**: [Muhammad Ghulam Jillani](https://pk.linkedin.com/in/jillanisofttech)
-- **Kaggle**: [Jillani SoftTech](https://www.kaggle.com/jillanisofttech)
-- **Medium**: [Jillani SoftTech](https://jillanisofttech.medium.com/)
-- **GitHub**: [MGJillaniMughal](https://github.com/MGJillaniMughal)
-- **Portfolio**: [Muhammad Ghulam Jillani](https://mgjillanimughal.github.io/)
+- **LinkedIn**: [Hemant Bunker](https://www.linkedin.com/in/hemant-bunker/)
+- **GitHub**: [aka-hemsa](https://github.com/aka-hemsa)
 
 ---
 
