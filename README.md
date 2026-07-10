@@ -31,7 +31,7 @@ To set up and run this project locally, follow these steps:
 
 1. **Clone the Repository**:
     ```bash
-    git clone https://github.com/MGJillaniMughal/AI-Healthcare-Assitance-Chatbot.git
+    git clone https://github.com/aka-hemsa/AI-Healthcare-Assistant.git
     cd AI-Healthcare-Assitance-Chatbot
     ```
 
